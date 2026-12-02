@@ -1,9 +1,9 @@
 {
   "identifiant": "com.damgau.22h30",
-  "version": "0.4.0",
-  "date": "2026-11-27",
-  "notes": "Contrôle avant export : bouton « Enregistrer et contrôler » (enregistre le projet, puis le relit). En rouge, « Ne pas exporter » : point de sortie absent ou durée hors de 14:00 à 16:00, titre sans rapport avec le fichier posé dessous, fonction d'ITW d'une autre personne, « A CHANGER ». En orange : médias introuvables ou hors du dossier du jour, fiche périmée (bandeau avec « Régénérer »).",
-  "zip": "versions/22h30-plug-in-0.4.0.zip",
-  "sha256": "d3a2115803a29ad5eae95364f6d91f847883474d0e4166bd3c82c90f631daf43",
+  "version": "0.4.1",
+  "date": "2026-12-02",
+  "notes": "Correction du contrôle avant export : les graphiques et calques de réglage ne sont plus annoncés comme « médias introuvables » (fausse alerte orange vue le 27/11).",
+  "zip": "versions/22h30-plug-in-0.4.1.zip",
+  "sha256": "7828290747d12a933a6ac7d4395de13eaa913c59b4be69a60aa3446b38096fd3",
   "redemarrer_premiere": false
 }
