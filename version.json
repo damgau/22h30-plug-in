@@ -1,9 +1,9 @@
 {
   "identifiant": "com.damgau.22h30",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "date": "2026-12-02",
-  "notes": "Correction du contrôle avant export : les graphiques et calques de réglage ne sont plus annoncés comme « médias introuvables » (fausse alerte orange vue le 27/11).",
-  "zip": "versions/22h30-plug-in-0.4.1.zip",
-  "sha256": "7828290747d12a933a6ac7d4395de13eaa913c59b4be69a60aa3446b38096fd3",
+  "notes": "Fiche du jour : caméraman lu quand le Casting n'a pas de virgule (Vedia, Canal Zoom) ; fonctions d'ITW sans parenthèses en trop ni tiret en tête ; mot coupé en fin de ligne recollé (« prêt-à-porter ») ; équipe TV Lux lue à la fin de la description.",
+  "zip": "versions/22h30-plug-in-0.4.2.zip",
+  "sha256": "51854548c3b67db6b4c7d98e4e8e0a7404e4e0095e866ce65bd6578471041fad",
   "redemarrer_premiere": false
 }
