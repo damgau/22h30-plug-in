@@ -1,9 +1,9 @@
 {
   "identifiant": "com.damgau.22h30",
-  "version": "0.4.2",
-  "date": "2026-12-02",
-  "notes": "Fiche du jour : caméraman lu quand le Casting n'a pas de virgule (Vedia, Canal Zoom) ; fonctions d'ITW sans parenthèses en trop ni tiret en tête ; mot coupé en fin de ligne recollé (« prêt-à-porter ») ; équipe TV Lux lue à la fin de la description.",
-  "zip": "versions/22h30-plug-in-0.4.2.zip",
-  "sha256": "51854548c3b67db6b4c7d98e4e8e0a7404e4e0095e866ce65bd6578471041fad",
+  "version": "0.4.3",
+  "date": "2026-12-03",
+  "notes": "Fiche du jour : conducteur lu par ses étiquettes (« Chapeau N », « En bref », « Idée sortie », « Générique fin ») au lieu de lignes fixes. Les jours à 3 brèves par bloc, sans 2e bloc ou avec le chapeau 5 remonté (02/12) sont lus correctement : plus de sujet pris pour une brève.",
+  "zip": "versions/22h30-plug-in-0.4.3.zip",
+  "sha256": "62ea797e75924875fb149495b5236fd947523140be7a5a85d341065dad48f99c",
   "redemarrer_premiere": false
 }
