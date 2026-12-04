@@ -1,9 +1,9 @@
 {
   "identifiant": "com.damgau.22h30",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "date": "2026-12-04",
-  "notes": "Durées dans la séquence maître : sous la pose des sujets, un aperçu de la durée de chaque « Sujets 0N » (celle de son MXF), puis « Ajuster les sujets dans la séquence maître ». Tout ce qui suit se décale d'autant, les trous du template restent ; transitions, jingles, musiques et générique suivent ; le logo s'allonge, ne raccourcit jamais. Rien ne bouge sans clic, le projet n'est pas enregistré. Premier essai : sur une copie du template.",
-  "zip": "versions/22h30-plug-in-0.5.1.zip",
-  "sha256": "a501e790a7f796b2ac379f858f80d78ef1835ec83d498e22eaa091cc205d0636",
+  "notes": "Thémas des sujets : dans la fiche du jour, nouvelle section avec un champ par sujet (texte déjà dans Premiere, sinon la 1re proposition de la fiche ; propositions du conducteur et du PDF en un clic ; 83 caractères au plus). « Écrire les thémas » écrit le texte dans le MOGRT du théma (V3) et met V2, V3 et V5 à la durée du MXF. Rien n'est écrit sans clic, le projet n'est pas enregistré. Premier essai : sur une copie du template.",
+  "zip": "versions/22h30-plug-in-0.5.2.zip",
+  "sha256": "a994901c2a3ea4dd7e7a785eeb3ef8f2a82af3f0a55f5d8892bbade2d0c27e9c",
   "redemarrer_premiere": false
 }
