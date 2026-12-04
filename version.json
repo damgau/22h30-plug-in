@@ -1,9 +1,9 @@
 {
   "identifiant": "com.damgau.22h30",
-  "version": "0.5.2",
+  "version": "0.6.0",
   "date": "2026-12-04",
-  "notes": "Thémas des sujets : dans la fiche du jour, nouvelle section avec un champ par sujet (texte déjà dans Premiere, sinon la 1re proposition de la fiche ; propositions du conducteur et du PDF en un clic ; 83 caractères au plus). « Écrire les thémas » écrit le texte dans le MOGRT du théma (V3) et met V2, V3 et V5 à la durée du MXF. Rien n'est écrit sans clic, le projet n'est pas enregistré. Premier essai : sur une copie du template.",
-  "zip": "versions/22h30-plug-in-0.5.2.zip",
-  "sha256": "a994901c2a3ea4dd7e7a785eeb3ef8f2a82af3f0a55f5d8892bbade2d0c27e9c",
+  "notes": "Titrages des sujets : dans la fiche du jour, nouvelle section par sujet. Signature : l'équipe de la fiche, écrite au clic et placée au premier écrit (5 s, fin 3 s avant la fin du sujet). ITW : une ligne par personne de la fiche (nom, fonction modifiables) ; ouvrir « Sujets 0N », mettre la tête de lecture au début de l'ITW, puis « Titrer ici » pose un titrage de 5 s. Fiche : le parti politique est retiré de la fin des fonctions. Rien n'est écrit sans clic, le projet n'est pas enregistré. Premier essai : sur une copie du template.",
+  "zip": "versions/22h30-plug-in-0.6.0.zip",
+  "sha256": "c39773e0fbb6a4bf8dc629e1151eb9285bc1cecf39adfff11c79e32eba9a21cf",
   "redemarrer_premiere": false
 }
