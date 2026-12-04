@@ -1,9 +1,9 @@
 {
   "identifiant": "com.damgau.22h30",
-  "version": "0.4.3",
-  "date": "2026-12-03",
-  "notes": "Fiche du jour : conducteur lu par ses étiquettes (« Chapeau N », « En bref », « Idée sortie », « Générique fin ») au lieu de lignes fixes. Les jours à 3 brèves par bloc, sans 2e bloc ou avec le chapeau 5 remonté (02/12) sont lus correctement : plus de sujet pris pour une brève.",
-  "zip": "versions/22h30-plug-in-0.4.3.zip",
-  "sha256": "62ea797e75924875fb149495b5236fd947523140be7a5a85d341065dad48f99c",
+  "version": "0.5.0",
+  "date": "2026-12-04",
+  "notes": "Pose des sujets : dans la fiche du jour, nouvelle section « Sujets dans le projet ». Une case par sujet (cochée si le sujet est relié par son PDF ; orange et décochée pour BX1, Matélé ou un rapprochement incertain). « Poser les sujets cochés » importe chaque MXF dans « 00 Médias » et le pose entier à 00:00 sur V1 de « Sujets 0N », jamais sur une V1 déjà occupée. Le projet n'est pas enregistré : vérifier, puis enregistrer. Premier essai : sur une copie du template.",
+  "zip": "versions/22h30-plug-in-0.5.0.zip",
+  "sha256": "2700f302e18559a99d232a797aa7c1f00a6a84c5bdc5969074edde09dda926b0",
   "redemarrer_premiere": false
 }
